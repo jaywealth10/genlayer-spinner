@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GenLayer loading spinner">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g class="spinner" transform-origin="32 32">
+    <path d="M32 8 A24 24 0 0 1 56 32" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M56 32 A24 24 0 0 1 32 56" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M32 56 A24 24 0 0 1 8 32" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M8 32 A24 24 0 0 1 32 8" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round"/>
+
+    <g filter="url(#softGlow)">
+      <circle cx="32" cy="8" r="3.2" fill="#A5F3FC"/>
+      <circle cx="56" cy="32" r="3.2" fill="#A5F3FC"/>
+      <circle cx="32" cy="56" r="3.2" fill="#E9D5FF"/>
+      <circle cx="8" cy="32" r="3.2" fill="#E9D5FF"/>
+    </g>
+
+    <path d="M40 20.5 28 15.8 19.5 24v16l8.5 8.2L40 43.5 32.5 40l-4.5 2.2-3.5-3.4V25.2l3.5-3.4 4.5 2.2z"
+          fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+  </g>
+
+  <style>
+    :root { color: #ffffff; }
+    .spinner {
+      animation: genlayer-spin 1.4s linear infinite;
+    }
+    @keyframes genlayer-spin {
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .spinner { animation-duration: 0s; }
+    }
+  </style>
+</svg>

@@ -1,0 +1,23 @@
+.genlayer-spinner {
+  width: 32px;
+  height: 32px;
+  display: inline-block;
+  animation: genlayer-spin 1.4s linear infinite;
+  color: currentColor;
+}
+
+.genlayer-spinner svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes genlayer-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genlayer-spinner {
+    animation-duration: 0s;
+  }
+}
